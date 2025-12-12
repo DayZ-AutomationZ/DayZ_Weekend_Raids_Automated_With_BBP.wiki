@@ -1,0 +1,1 @@
+Welcome to the DayZ_Weekend_Raids_Automated_With_BBP wiki!
